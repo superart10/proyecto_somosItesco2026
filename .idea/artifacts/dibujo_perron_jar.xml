@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="dibujo_perron:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/dibujo_perron_jar</output-path>
+    <root id="archive" name="dibujo_perron.jar">
+      <element id="module-output" name="dibujo_perron" />
+    </root>
+  </artifact>
+</component>
